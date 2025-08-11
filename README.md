@@ -112,14 +112,15 @@
 }
 
 body{
-    background: url(img/bg-desktop.webp);
+    background: url(https://www.shutterstock.com/image-photo/hd-wallpaper-mountains-landscapes-moon-260nw-2389525731.jpg);
+    
     color: rgb(255, 255, 255);
     font-family: bai-Jamjuree;
 }
 
 footer{
-    background-color: rgb(255, 0, 0);
-    color: aliceblue;
+    background-color: rgb(0, 0, 0);/*mudei a cor para preto*/
+    color: rgb(255, 255, 255);
     position: fixed;
     bottom: 0;
     width: 100%;
@@ -141,7 +142,7 @@ footer p{
 
 .cartao {
     margin: 1rem 1rem;
-    background-color: rgb(12, 62, 62);
+    background-color: rgb(4, 167, 255);/*mudei a cor do fundo das cartas*/
     height: 20rem;
     flex-grow: 1;
     flex-basis: calc(33% - 6rem);
@@ -195,5 +196,7 @@ footer p{
 .cartao-conteudo p {
     margin-top: 1rem;
     padding: 2rem;
+    margin-top: 4rem;
+}
     margin-top: 4rem;
 }
